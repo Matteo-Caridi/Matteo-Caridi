@@ -11,7 +11,10 @@ Since 2023 I have been working on the main web and mobile application at Tilby: 
 
 - **[Pieno](https://github.com/Matteo-Caridi/pieno)**: find the cheapest fuel station near you, using the prices Italian stations report every day to the Ministry. Angular, a token-based design system documented in Storybook, an opt-in map, offline support, unit, end-to-end and visual regression tests.
   [Open the app](https://matteo-caridi.github.io/pieno/) · [Storybook](https://matteo-caridi.github.io/pieno/storybook/)
-- **[Tessera](https://github.com/Matteo-Caridi/tessera)**: an accessible Angular component library built on design tokens, Signals and standalone components. In progress.
+- **[Tessera](https://github.com/Matteo-Caridi/tessera)**: accessible Angular components (select with search, data table, tabs, dialog, toast and more) built on design tokens and Signals, with light and dark themes checked for WCAG contrast.
+  [Storybook](https://matteo-caridi.github.io/tessera/)
+- **[Bottega](https://github.com/Matteo-Caridi/bottega)**: back office for a small online shop built with Tessera: sales overview with an SVG chart, thousands of orders with filters kept in the URL and virtual scrolling, customer list.
+  [Open the app](https://matteo-caridi.github.io/bottega/)
 
 #### Stack
 
