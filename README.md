@@ -16,6 +16,9 @@ Since 2023 I have been working on the main web and mobile application at Tilby: 
 - **[Bottega](https://github.com/Matteo-Caridi/bottega)**: back office for a small online shop built with Tessera: sales overview with an SVG chart, thousands of orders with filters kept in the URL and virtual scrolling, customer list.
   [Open the app](https://matteo-caridi.github.io/bottega/)
 
+- **[Turni](https://github.com/Matteo-Caridi/turni)**: weekly shift planner for a small café, in React and TypeScript: overlaps, short rests and overtime flagged while you plan, shifts moved by dragging or with the keyboard, undo, CSV export.
+  [Open the app](https://matteo-caridi.github.io/turni/)
+
 #### Stack
 
 Angular (Signals, standalone components, RxJS, NgRx) · TypeScript · SCSS and Tailwind CSS · Angular Material · React and Redux · Capacitor · Playwright, Cypress, Vitest · Storybook · Figma · Git, GitLab CI, GitHub Actions
