@@ -19,6 +19,13 @@ Since 2023 I have been working on the main web and mobile application at Tilby: 
 - **[Turni](https://github.com/Matteo-Caridi/turni)**: weekly shift planner for a small café, in React and TypeScript: overlaps, short rests and overtime flagged while you plan, shifts moved by dragging or with the keyboard, undo, CSV export.
   [Open the app](https://matteo-caridi.github.io/turni/)
 
+- **[CUP booking redesign](https://matteo-caridi.github.io/work/cup.html)**: the Italian flow for booking a specialist visit, rebuilt around the prescription's priority: appointments marked in time or late, distance filter, calendar file at the end. React and TypeScript.
+  [Open the demo](https://matteo-caridi.github.io/cup/)
+
+#### Writing
+
+- [Drag and drop without a mouse](https://matteo-caridi.github.io/writing/drag-and-drop-without-a-mouse.html): making shift moves in Turni work with the keyboard and a screen reader.
+
 #### Stack
 
 Angular (Signals, standalone components, RxJS, NgRx) · TypeScript · SCSS and Tailwind CSS · Angular Material · React and Redux · Capacitor · Playwright, Cypress, Vitest · Storybook · Figma · Git, GitLab CI, GitHub Actions
