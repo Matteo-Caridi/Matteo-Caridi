@@ -5,7 +5,7 @@ Frontend developer in Turin, Italy. I build user interfaces in Angular and TypeS
 Since 2023 I have been working on the main web and mobile application at Tilby: the internal component library, the migration to Signals and standalone components, OnPush rendering on data-heavy screens and end-to-end tests with Playwright. Before that I worked with React, Angular and C#/.NET on consulting projects.
 
 **Open to new roles** as Frontend or UI Engineer, remote or in the Turin area.
-[LinkedIn](https://www.linkedin.com/in/matteo-caridi) · caridimatteo0@gmail.com
+[Portfolio](https://matteo-caridi.github.io) · [LinkedIn](https://www.linkedin.com/in/matteo-caridi) · caridimatteo0@gmail.com
 
 #### Projects
 
